@@ -8,8 +8,8 @@
   },
   "fortinet-ngfw-fortigate-arch": {
     "char_count": 7428,
-    "sha256": "4f25152dfdaf9acf1d76dce67deaea371f731095a5efacb9e75fd5acd743c092",
-    "updated_at": "2026-11-16T12:17:31.905570+00:00",
+    "sha256": "332731db8c1d0e10cfff02ff41de33c7c3880a33f22ebef19f470cb42b812a54",
+    "updated_at": "2026-11-23T13:52:49.667661+00:00",
     "url": "https://docs.fortinet.com/product/fortigate/",
     "word_count": 474
   },
@@ -29,8 +29,8 @@
   },
   "panw-ngfw-pan-os-arch": {
     "char_count": 2945,
-    "sha256": "060586a03e935447f6eefe5dfda37690702d6ad56d1b55f138f8ad68d2036997",
-    "updated_at": "2026-11-16T12:17:29.472369+00:00",
+    "sha256": "f2eb271c3ff59239b0f778eaacd7e0293609997a4e13dc06efcf3c7f516f754f",
+    "updated_at": "2026-11-23T13:52:47.631935+00:00",
     "url": "https://docs.paloaltonetworks.com/pan-os",
     "word_count": 455
   },
