@@ -8,8 +8,8 @@
   },
   "fortinet-ngfw-fortigate-arch": {
     "char_count": 8107,
-    "sha256": "7a5b6ce1e75367c2bfa4b1870bd08635f99014ed91ffc8a87d91259732eb43a3",
-    "updated_at": "2026-12-07T14:27:18.882537+00:00",
+    "sha256": "3cf09230b2f5a0579c224995efb9f75fee9bcf7fa622406749b5970d319bf6f6",
+    "updated_at": "2026-12-14T20:14:08.510733+00:00",
     "url": "https://docs.fortinet.com/product/fortigate/",
     "word_count": 510
   },
@@ -29,8 +29,8 @@
   },
   "panw-ngfw-pan-os-arch": {
     "char_count": 2945,
-    "sha256": "060586a03e935447f6eefe5dfda37690702d6ad56d1b55f138f8ad68d2036997",
-    "updated_at": "2026-12-07T14:27:16.781846+00:00",
+    "sha256": "f2eb271c3ff59239b0f778eaacd7e0293609997a4e13dc06efcf3c7f516f754f",
+    "updated_at": "2026-12-14T20:14:06.412174+00:00",
     "url": "https://docs.paloaltonetworks.com/pan-os",
     "word_count": 455
   },
@@ -49,10 +49,10 @@
     "word_count": 208
   },
   "panw-secops-cortex-xdr-arch": {
-    "char_count": 666,
-    "sha256": "9beac92fc59f04e1d649e698221e68a002ae49dd5dcb7e94747bbcd111c5f0d1",
-    "updated_at": "2026-11-16T12:17:31.076544+00:00",
+    "char_count": 833,
+    "sha256": "70a5806ac06b4dabd6334a873eb1aaaa3a574a4789cd6bd1623f50d72b521752",
+    "updated_at": "2026-12-14T20:14:07.275067+00:00",
     "url": "https://docs.paloaltonetworks.com/cortex/cortex-xdr",
-    "word_count": 98
+    "word_count": 119
   }
 }
