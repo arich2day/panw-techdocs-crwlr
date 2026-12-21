@@ -8,8 +8,8 @@
   },
   "fortinet-ngfw-fortigate-arch": {
     "char_count": 8107,
-    "sha256": "3cf09230b2f5a0579c224995efb9f75fee9bcf7fa622406749b5970d319bf6f6",
-    "updated_at": "2026-12-14T20:14:08.510733+00:00",
+    "sha256": "bf8e3222ba0db23b6a2166cc2fa95431b1ca1ccc1056faf05861d3162acfa87c",
+    "updated_at": "2026-12-21T11:22:46.534054+00:00",
     "url": "https://docs.fortinet.com/product/fortigate/",
     "word_count": 510
   },
